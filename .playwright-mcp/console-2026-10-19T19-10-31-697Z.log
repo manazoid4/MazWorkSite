@@ -1,0 +1,5 @@
+[     693ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4321/_vercel/insights/script.js:0
+[     694ms] [LOG] [Vercel Web Analytics] Failed to load script from /_vercel/insights/script.js. Be sure to enable Web Analytics for your project and deploy again. See https://vercel.com/docs/analytics/quickstart for more information. @ http://localhost:4321/_next/static/chunks/1yr7cbhtv7ryb.js:0
+[   82696ms] Transition was aborted because of invalid state. ViewTransition opt-in disabled
+[   82996ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:4321/_vercel/insights/script.js:0
+[   82997ms] [LOG] [Vercel Web Analytics] Failed to load script from /_vercel/insights/script.js. Be sure to enable Web Analytics for your project and deploy again. See https://vercel.com/docs/analytics/quickstart for more information. @ http://localhost:4321/_next/static/chunks/1yr7cbhtv7ryb.js:0

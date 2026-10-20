@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "app/prices/prices.css"
+        ],
+        "createdAt": "2026-10-20T17:38:59.187Z",
+        "reason": "Claude triage: .pz-who has no border-radius; the 4px coral rule is a plain top divider, not an accent on a rounded card"
+      }
+    ]
+  }
+}

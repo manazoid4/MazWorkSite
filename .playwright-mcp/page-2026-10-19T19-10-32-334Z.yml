@@ -1,0 +1,386 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - main [ref=e3]:
+    - generic [ref=e4]:
+      - link "MW Maz Works" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: MW
+        - strong [ref=e8]: Maz Works
+      - navigation "Primary navigation" [ref=e9]:
+        - button "Menu" [ref=e11] [cursor=pointer]
+        - link "Get a Quote" [ref=e13] [cursor=pointer]:
+          - /url: /contact
+    - region [ref=e14]:
+      - paragraph [ref=e15]: Prices
+      - heading "Choose a one-off build or monthly help." [level=1] [ref=e16]
+      - paragraph [ref=e17]: I can build a system once, keep your online presence current each month, or answer calls you miss. The scope and price are agreed before work starts. Not VAT-registered, so the quote is the price you pay.
+      - paragraph [ref=e18]: Start with a free preview and price, within 1 working day. Choose one useful job; add more when you need it.
+      - generic [ref=e19]:
+        - link "Get my free preview" [ref=e20] [cursor=pointer]:
+          - /url: /free-plan?src=prices-hero#leak-check-form
+        - link "See how it works" [ref=e21] [cursor=pointer]:
+          - /url: /what-we-do#systems
+          - text: See how it works
+          - generic [aria-hidden] [ref=e22]: →
+    - region [ref=e23]:
+      - heading "Packages, add-ons and terms" [level=2] [ref=e24]
+      - heading "One-off or monthly" [level=3] [ref=e25]
+      - paragraph [ref=e26]:
+        - link "One-off prices" [ref=e27] [cursor=pointer]:
+          - /url: "#systems"
+        - text: ·
+        - link "Monthly services" [ref=e28] [cursor=pointer]:
+          - /url: "#monthly"
+      - heading "What problem do you want gone?" [level=3] [ref=e29]
+      - generic [ref=e30]:
+        - navigation "Pick your problem" [ref=e31]:
+          - paragraph [ref=e32]: Tap the one that sounds like you.
+          - list [ref=e33]:
+            - listitem [ref=e34]:
+              - link "Missed calls £99" [ref=e35] [cursor=pointer]:
+                - /url: "#missed-calls"
+                - generic [ref=e36]: Missed calls
+                - generic [ref=e37]: £99
+            - listitem [ref=e38]:
+              - link "Bookings and no-shows £99" [ref=e39] [cursor=pointer]:
+                - /url: "#bookings"
+                - generic [ref=e40]: Bookings and no-shows
+                - generic [ref=e41]: £99
+            - listitem [ref=e42]:
+              - link "Quotes that go quiet £99" [ref=e43] [cursor=pointer]:
+                - /url: "#quotes"
+                - generic [ref=e44]: Quotes that go quiet
+                - generic [ref=e45]: £99
+            - listitem [ref=e46]:
+              - link "Customer updates £99" [ref=e47] [cursor=pointer]:
+                - /url: "#updates"
+                - generic [ref=e48]: Customer updates
+                - generic [ref=e49]: £99
+            - listitem [ref=e50]:
+              - link "Reviews and repeat customers £99" [ref=e51] [cursor=pointer]:
+                - /url: "#reviews"
+                - generic [ref=e52]: Reviews and repeat customers
+                - generic [ref=e53]: £99
+            - listitem [ref=e54]:
+              - link "All of it joined up from £595" [ref=e55] [cursor=pointer]:
+                - /url: "#joined-up"
+                - generic [ref=e56]: All of it joined up
+                - generic [ref=e57]: from £595
+        - group [ref=e59]:
+          - generic "Missed calls £99" [ref=e60] [cursor=pointer]:
+            - generic [ref=e61]: Missed calls
+            - generic [ref=e62]: £99
+        - group [ref=e64]:
+          - generic "Bookings and no-shows £99" [ref=e65] [cursor=pointer]:
+            - generic [ref=e66]: Bookings and no-shows
+            - generic [ref=e67]: £99
+        - group [ref=e69]:
+          - generic "Quotes that go quiet £99" [ref=e70] [cursor=pointer]:
+            - generic [ref=e71]: Quotes that go quiet
+            - generic [ref=e72]: £99
+        - group [ref=e74]:
+          - generic "Customer updates £99" [ref=e75] [cursor=pointer]:
+            - generic [ref=e76]: Customer updates
+            - generic [ref=e77]: £99
+        - group [ref=e79]:
+          - generic "Reviews and repeat customers £99" [ref=e80] [cursor=pointer]:
+            - generic [ref=e81]: Reviews and repeat customers
+            - generic [ref=e82]: £99
+        - group [ref=e84]:
+          - generic "All of it joined up from £595" [ref=e85] [cursor=pointer]:
+            - generic [ref=e86]: All of it joined up
+            - generic [ref=e87]: from £595
+      - heading "Four steps, one for every size of job" [level=3] [ref=e88]
+      - list "The fix ladder" [ref=e89]:
+        - listitem [ref=e90]:
+          - link "Free preview A working preview with your business name, and a fixed price. £0" [ref=e91] [cursor=pointer]:
+            - /url: /free-plan
+            - strong [ref=e92]: Free preview
+            - generic [ref=e93]: A working preview with your business name, and a fixed price.
+            - generic [ref=e94]: £0
+        - listitem [ref=e95]:
+          - link "Starter One task from the automation menu that runs by itself, plus 2 small set-ups free. £99" [ref=e96] [cursor=pointer]:
+            - /url: /prices#systems
+            - strong [ref=e97]: Starter
+            - generic [ref=e98]: One task from the automation menu that runs by itself, plus 2 small set-ups free.
+            - generic [ref=e99]: £99
+        - listitem [ref=e100]:
+          - link "Business System Three tasks joined up, plus a weekly report. from £595" [ref=e101] [cursor=pointer]:
+            - /url: /prices#systems
+            - strong [ref=e102]: Business System
+            - generic [ref=e103]: Three tasks joined up, plus a weekly report.
+            - generic [ref=e104]: from £595
+        - listitem [ref=e105]:
+          - link "Custom Software, a portal or an app built for you. from £2,450" [ref=e106] [cursor=pointer]:
+            - /url: /prices#systems
+            - strong [ref=e107]: Custom
+            - generic [ref=e108]: Software, a portal or an app built for you.
+            - generic [ref=e109]: from £2,450
+      - generic [ref=e110]:
+        - heading "Automation and custom software" [level=3] [ref=e111]
+        - paragraph [ref=e112]: "One task, three joined up, or something built for you. Creators: your Starter is comment-to-get-it, for £79."
+        - generic [ref=e113]:
+          - article [ref=e114]:
+            - paragraph [ref=e115]: The easy way to start
+            - heading "Starter Automation" [level=3] [ref=e116]
+            - paragraph [ref=e117]: £99
+            - paragraph [ref=e118]: Stop doing the same follow-up by hand. Pick one task, such as replying to a missed call, chasing a quote or requesting a review, and have it run on your existing tools.
+            - paragraph [ref=e119]:
+              - strong [ref=e120]: "Best for:"
+              - text: Owners repeating one task by hand who want to start small.
+            - paragraph [ref=e121]:
+              - strong [ref=e122]: "Running costs:"
+              - text: Nothing monthly from me. Care plan is optional, £39/month.
+            - paragraph [ref=e123]:
+              - strong [ref=e124]: "What you’ll see working:"
+              - text: Trigger your chosen task with a test enquiry or booking. Watch the agreed message or update reach the right place without retyping it.
+            - group [ref=e125]:
+              - generic "What’s included, and what isn’t" [ref=e126] [cursor=pointer]
+            - link "Get my free preview" [ref=e127] [cursor=pointer]:
+              - /url: /free-plan?package=Starter%20Automation#leak-check-form
+              - text: Get my free preview
+              - generic [aria-hidden] [ref=e128]: →
+          - article [ref=e129]:
+            - paragraph [ref=e130]: For a joined-up customer journey
+            - heading "Business System" [level=3] [ref=e131]
+            - paragraph [ref=e132]: From £595
+            - paragraph [ref=e133]: Keep enquiries, follow-ups and the next action together. Three connected tasks, one customer list and a weekly report help your team see who needs attention.
+            - paragraph [ref=e134]:
+              - strong [ref=e135]: "Best for:"
+              - text: Owners who copy details between apps and chase customers by hand.
+            - paragraph [ref=e136]:
+              - strong [ref=e137]: "Running costs:"
+              - text: First month of Care plan included, then optional care at £39/month.
+            - paragraph [ref=e138]:
+              - strong [ref=e139]: "What you’ll see working:"
+              - text: Follow one test customer through all three agreed tasks. Check their details stay together and the weekly report shows the next action.
+            - group [ref=e140]:
+              - generic "What’s included, and what isn’t" [ref=e141] [cursor=pointer]
+            - link "Get my free preview" [ref=e142] [cursor=pointer]:
+              - /url: /free-plan?package=Business%20System#leak-check-form
+              - text: Get my free preview
+              - generic [aria-hidden] [ref=e143]: →
+          - article [ref=e144]:
+            - heading "Custom Software" [level=3] [ref=e145]
+            - paragraph [ref=e146]: From £2,450
+            - paragraph [ref=e147]: Give your team one place to do a job that spreadsheets and off-the-shelf apps cannot handle. Start with a clearly scoped tool, portal or workflow you own.
+            - paragraph [ref=e148]:
+              - strong [ref=e149]: "Best for:"
+              - text: Businesses whose way of working no off-the-shelf app supports.
+            - paragraph [ref=e150]:
+              - strong [ref=e151]: "Running costs:"
+              - text: Nothing monthly from me. Care plan is optional, £39/month. Hosting and other tools are paid by you at cost.
+            - paragraph [ref=e152]:
+              - strong [ref=e153]: "What you’ll see working:"
+              - text: Your team completes the agreed real-world job in each stage, including permissions and error cases, before signing that stage off.
+            - group [ref=e154]:
+              - generic "What’s included, and what isn’t" [ref=e155] [cursor=pointer]
+            - link "Get my free preview" [ref=e156] [cursor=pointer]:
+              - /url: /free-plan?package=Custom%20Software#leak-check-form
+              - text: Get my free preview
+              - generic [aria-hidden] [ref=e157]: →
+      - generic [ref=e158]:
+        - heading "Pages and websites" [level=3] [ref=e159]
+        - paragraph [ref=e160]: Same prices for every business and creator. A Website is a Launch Page plus four more pages.
+        - generic [ref=e161]:
+          - article [ref=e162]:
+            - paragraph [ref=e163]: One page that does the selling
+            - heading "Launch Page" [level=3] [ref=e164]
+            - paragraph [ref=e165]: £295
+            - paragraph [ref=e166]: Give people one clear place to understand your offer and book, buy or enquire. Copy, the page and the agreed follow-up are set up together, on accounts you own.
+            - paragraph [ref=e167]:
+              - strong [ref=e168]: "Best for:"
+              - text: "Businesses or creators selling one offer: a service, appointment or download."
+            - paragraph [ref=e169]:
+              - strong [ref=e170]: "Running costs:"
+              - text: Nothing monthly from me. Care plan is optional, £39/month. Domain and hosting are paid by you.
+            - paragraph [ref=e171]:
+              - strong [ref=e172]: "What you’ll see working:"
+              - text: Complete the agreed booking, test-mode purchase or enquiry on a phone. Check it reaches your account and the customer receives the right confirmation.
+            - group [ref=e173]:
+              - generic "What’s included, and what isn’t" [ref=e174] [cursor=pointer]
+            - link "Get my free preview" [ref=e175] [cursor=pointer]:
+              - /url: /free-plan?package=Launch%20Page#leak-check-form
+              - text: Get my free preview
+              - generic [aria-hidden] [ref=e176]: →
+          - article [ref=e177]:
+            - heading "Website" [level=3] [ref=e178]
+            - paragraph [ref=e179]: From £1,295
+            - paragraph [ref=e180]: Help customers choose the right service and take the next step. Five pages, written for you, with enquiries or bookings connected to one list and an instant reply.
+            - paragraph [ref=e181]:
+              - strong [ref=e182]: "Best for:"
+              - text: "Businesses that need more than one page: several services, areas or audiences."
+            - paragraph [ref=e183]:
+              - strong [ref=e184]: "Running costs:"
+              - text: Nothing monthly from me. Care plan is optional, £39/month. Domain and hosting are paid by you.
+            - paragraph [ref=e185]:
+              - strong [ref=e186]: "What you’ll see working:"
+              - text: Find a service on your phone and send a test enquiry or booking. Check it appears in your list, sends a reply and tells your team what to do next.
+            - group [ref=e187]:
+              - generic "What’s included, and what isn’t" [ref=e188] [cursor=pointer]
+            - link "Get my free preview" [ref=e189] [cursor=pointer]:
+              - /url: /free-plan?package=Website#leak-check-form
+              - text: Get my free preview
+              - generic [aria-hidden] [ref=e190]: →
+      - generic [ref=e191]:
+        - heading "For creators with an audience" [level=3] [ref=e192]
+        - paragraph [ref=e193]: Follow up on interest in your posts. Need a sales page too? See Launch Page above.
+        - article [ref=e195]:
+          - paragraph [ref=e196]: Starter, creator job
+          - heading "Starter for creators" [level=3] [ref=e197]
+          - paragraph [ref=e198]: £79
+          - paragraph [ref=e199]: Turn interest in a post into a follow-up you control. Send your resource, invite people onto your email list and welcome new subscribers without replying to each person by hand.
+          - paragraph [ref=e200]:
+            - strong [ref=e201]: "Best for:"
+            - text: Creators with followers who want a list they own and a path from a post to a sale.
+          - paragraph [ref=e202]:
+            - strong [ref=e203]: "Running costs:"
+            - text: Nothing monthly from me. Care plan is optional, £39/month.
+          - paragraph [ref=e204]:
+            - strong [ref=e205]: "What you’ll see working:"
+            - text: Use a test follower to request the resource, opt into your list and receive the welcome email. Check every step on your phone.
+          - group [ref=e206]:
+            - generic "What’s included, and what isn’t" [ref=e207] [cursor=pointer]
+          - link "Get my free preview" [ref=e208] [cursor=pointer]:
+            - /url: /free-plan?package=Starter%20for%20creators#leak-check-form
+            - text: Get my free preview
+            - generic [aria-hidden] [ref=e209]: →
+      - heading "Monthly service" [level=3] [ref=e210]
+      - generic [ref=e211]:
+        - article [ref=e212]:
+          - heading "Managed presence" [level=3] [ref=e213]
+          - paragraph [ref=e214]: From £180/month
+          - paragraph [ref=e215]: You send existing photos. I keep your website, Google and social posts current.
+          - group [ref=e216]:
+            - generic "What’s included and how it works" [ref=e217] [cursor=pointer]
+          - link "What’s included →" [ref=e218] [cursor=pointer]:
+            - /url: /managed-presence
+          - link "Ask about managed presence →" [ref=e219] [cursor=pointer]:
+            - /url: /contact?service=managed-presence#contact
+        - article [ref=e220]:
+          - heading "After-Hours Receptionist" [level=3] [ref=e221]
+          - paragraph [ref=e222]: £79/month
+          - paragraph [ref=e223]: Give missed callers a way to explain what they need while you keep working. They hear your greeting, get answers from your information and leave a message for you to follow up.
+          - group [ref=e224]:
+            - generic "What’s included and how it works" [ref=e225] [cursor=pointer]
+          - link "How it works" [ref=e226] [cursor=pointer]:
+            - /url: /after-hours-receptionist
+            - text: How it works
+            - generic [aria-hidden] [ref=e227]: →
+          - link "Get my free preview" [ref=e228] [cursor=pointer]:
+            - /url: /free-plan?package=After-Hours%20Receptionist#leak-check-form
+            - text: Get my free preview
+            - generic [aria-hidden] [ref=e229]: →
+          - paragraph [ref=e230]: Already heard your demo? Subscribe below. Your first month is charged at checkout.
+          - link "Buy now" [ref=e231] [cursor=pointer]:
+            - /url: https://buy.stripe.com/9B69ALam8eaJ2uweD6abK00
+      - paragraph [ref=e232]: No working, no invoice. You see it working on your own phone before you pay anything. If I can’t get it working the way we agreed, you don’t pay. Starter Automation’s £99 comes off a Business System booked within 60 days. The creator Starter’s £79 comes off a Launch Page booked within 60 days. A Launch Page’s £295 comes off a Website booked within 60 days.
+      - paragraph [ref=e233]:
+        - strong [ref=e234]: UK price match.
+        - text: Found the same done-for-you job cheaper from a UK business? Send me their written quote for the same scope as a one-off price. I’ll match it, or tell you plainly what’s different.
+      - group [ref=e235]:
+        - 'generic "The automation menu: what each job does" [ref=e236] [cursor=pointer]'
+      - group [ref=e237]:
+        - generic "Always included, whichever step you pick" [ref=e238] [cursor=pointer]
+      - group [ref=e239]:
+        - generic "Compare the three packages" [ref=e240] [cursor=pointer]
+      - group [ref=e241]:
+        - generic "Small set-ups, add-ons and care" [ref=e242] [cursor=pointer]
+      - group [ref=e243]:
+        - generic "What is it costing you now? Own it vs rent it" [ref=e244] [cursor=pointer]
+      - group [ref=e245]:
+        - generic "What happens next, and the 30 days of tweaks" [ref=e246] [cursor=pointer]
+        - text: ✓ ✓ ✓ ✓ £ £ £
+      - group [ref=e247]:
+        - 'generic "Build your own: tap your headaches, see the price" [ref=e248] [cursor=pointer]'
+      - link "Get my free preview" [ref=e250] [cursor=pointer]:
+        - /url: /free-plan?src=prices#leak-check-form
+    - region [ref=e251]:
+      - paragraph [ref=e252]: For agencies and professional practices
+      - heading "Two ways to start" [level=2] [ref=e253]
+      - group [ref=e254]:
+        - generic "Compare single tasks with joined-up systems, and owning with renting" [ref=e255] [cursor=pointer]
+    - generic [ref=e256]:
+      - generic [ref=e257]:
+        - generic [ref=e258]:
+          - paragraph [ref=e259]: Which one are you?
+          - group "Which one are you?" [ref=e260]:
+            - button "Salon" [ref=e261] [cursor=pointer]
+            - button "Garage" [ref=e262] [cursor=pointer]
+            - button "Clinic" [ref=e263] [cursor=pointer]
+            - button "Cafe" [ref=e264] [cursor=pointer]
+            - button "Trades" [ref=e265] [cursor=pointer]
+            - button "Something else" [ref=e266] [cursor=pointer]
+          - paragraph [ref=e267]: Pick yours and see the jobs that could run on their own while you work.
+          - paragraph [ref=e268]:
+            - link "Get my free preview" [ref=e269] [cursor=pointer]:
+              - /url: /free-plan?src=footer-convert#leak-check-form
+          - paragraph [ref=e270]: Free. No call needed. You see it working with your business name before you pay anything.
+        - region [ref=e271]:
+          - generic [ref=e272]:
+            - heading "Not ready yet?" [level=2] [ref=e273]
+            - paragraph [ref=e274]: "One email a month: a job you can hand off, and how it works."
+          - generic [ref=e275]:
+            - generic [ref=e276]:
+              - textbox "Email address" [ref=e277]:
+                - /placeholder: you@business.co.uk
+              - button "Join" [ref=e278] [cursor=pointer]
+            - textbox [aria-hidden] [ref=e279]
+            - paragraph [ref=e280]:
+              - text: Unsubscribe any time.
+              - link "Privacy" [ref=e281] [cursor=pointer]:
+                - /url: /privacy
+              - text: .
+      - generic [ref=e282]:
+        - paragraph [ref=e283]: Every enquiry answered. Every booking confirmed. You stay on the job.
+        - generic [ref=e284]:
+          - text: Automation, connected tools and custom software for UK small businesses, by Manazir Hussain.
+          - link "info@mazworks.uk" [ref=e285] [cursor=pointer]:
+            - /url: mailto:info@mazworks.uk
+      - navigation "Footer" [ref=e286]:
+        - link "Prices" [ref=e287] [cursor=pointer]:
+          - /url: /prices
+        - link "Managed presence" [ref=e288] [cursor=pointer]:
+          - /url: /managed-presence
+        - link "How it works" [ref=e289] [cursor=pointer]:
+          - /url: /what-we-do
+        - link "Who it’s for" [ref=e290] [cursor=pointer]:
+          - /url: /for
+        - link "Proof" [ref=e291] [cursor=pointer]:
+          - /url: /proof
+        - link "FAQ" [ref=e292] [cursor=pointer]:
+          - /url: /faq
+        - link "Refer a business" [ref=e293] [cursor=pointer]:
+          - /url: /refer
+        - link "Client work" [ref=e294] [cursor=pointer]:
+          - /url: /work/scrap-finance-partners
+        - link "Contact" [ref=e295] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=e296]:
+        - generic [ref=e297]:
+          - text: © 2026 Maz Works ·
+          - link "Site map" [ref=e298] [cursor=pointer]:
+            - /url: /site-map
+          - text: ·
+          - link "Terms" [ref=e299] [cursor=pointer]:
+            - /url: /terms
+          - text: ·
+          - link "Privacy" [ref=e300] [cursor=pointer]:
+            - /url: /privacy
+          - text: ·
+          - link "LinkedIn ↗" [ref=e301] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/maz-works
+        - generic [ref=e302]:
+          - text: "Fixed quotes · Not VAT-registered · Lab / Physical products:"
+          - link "Video" [ref=e303] [cursor=pointer]:
+            - /url: /video
+          - text: ·
+          - link "Objects" [ref=e304] [cursor=pointer]:
+            - /url: /3d-printing
+          - text: ·
+          - link "Lab" [ref=e305] [cursor=pointer]:
+            - /url: /lab
+          - text: ·
+          - link "Back to top ↑" [ref=e306] [cursor=pointer]:
+            - /url: "#main-content"

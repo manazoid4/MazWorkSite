@@ -1,0 +1,46 @@
+{
+  "title": "Choose the homepage opening",
+  "question": "Pick the structure that feels like the right starting point. This chooses the first-viewport composition, not the final copy. I’ll still refine the full message and keep both audiences visible.",
+  "options": [
+    {
+      "id": "working-note",
+      "kind": "assigned",
+      "label": "The Working Note",
+      "kicker": "THE ROLL",
+      "lineage": "A founder’s practical job note: identify friction, find the fit, show the improvement.",
+      "thesis": "Treat the business problem as the first thing to understand—not a service to sell.",
+      "palette": ["#f5f4ef", "#171714", "#a54221", "#f4ad16"],
+      "materials": ["plainspoken type", "thin working-paper rules", "one signal-colour action"],
+      "viewport": "One bold promise, a concise explanation, the founder’s relevant experience, and a three-step problem-to-improvement note beneath. The existing demo and real work follow as evidence.",
+      "risk": "Can feel like a worksheet if the typography and writing lack conviction.",
+      "html": ".impeccable/mocks/decision/assigned.html"
+    },
+    {
+      "id": "two-front-doors",
+      "kind": "dealt",
+      "label": "Two Clear Routes",
+      "lineage": "A visitor chooses between two recognizable business situations before browsing offers.",
+      "thesis": "Give small businesses and professional teams a clear route without making Maz Works two different businesses.",
+      "palette": ["#f4f1e9", "#1a1915", "#b64626", "#f4ad16"],
+      "materials": ["plain language", "numbered journey steps", "divided editorial spread"],
+      "viewport": "A shared promise and CTA, followed immediately by two equal paths: customer-facing businesses and professional teams. Each route names a real problem and points to relevant evidence.",
+      "risk": "Two equal paths can fragment the identity if the shared promise is weak.",
+      "html": ".impeccable/mocks/decision/dealt-2.html"
+    },
+    {
+      "id": "evidence-first",
+      "kind": "dealt",
+      "label": "Evidence First",
+      "lineage": "An open-work index puts an inspectable real build beside the promise.",
+      "thesis": "Build trust by showing what exists, then invite the visitor to bring their own problem.",
+      "palette": ["#ffffff", "#181815", "#a54221", "#f4ad16"],
+      "materials": ["real project screenshots", "large typographic hierarchy", "compact proof labels"],
+      "viewport": "A broad problem-solving promise beside a real client project, followed by separate small-business and B2B proof routes and one enquiry action.",
+      "risk": "A single website example may make the business look like a web-design service again.",
+      "html": ".impeccable/mocks/decision/dealt-3.html"
+    }
+  ],
+  "reroll": {"registers": ["safer", "bolder"]},
+  "buildPath": {"value": "code", "toggle": false},
+  "steer": true
+}
