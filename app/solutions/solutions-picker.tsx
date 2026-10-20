@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { MAIN_CTA } from '../site';
 import { OFFERS } from '../offers';
 import { BIZ_TYPES, NEXT_THREE, SOLUTIONS, demoHref, jobNames, type BizId, type Solution } from './data';
+import '../light-system.css';
 import './solutions.css';
 
 /** `#missed-calls` or `#missed-calls/salon`: the solution, then optionally the business type. */
@@ -115,9 +116,9 @@ export function SolutionsPicker({ startOpen, firstSelected }: { startOpen: boole
 
   return (
     <div className={`sol${hydrated ? ' sol-js' : ''}`} id="solutions">
-      <nav aria-label="Pick your problem">
-        <p className="sol-prompt">Tap the one that sounds like you.</p>
-        <ul className="sol-picker">
+      <nav aria-label="Browse solutions">
+        <h2 className="sol-prompt">Browse by what you need to improve</h2>
+      <ul className="sol-picker">
           {SOLUTIONS.map((solution) => (
             <li key={solution.id}>
               <a href={`#${solution.id}`} aria-current={hydrated && sel === solution.id ? 'true' : undefined} onClick={(event) => choose(solution.id, event)}>

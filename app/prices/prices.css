@@ -191,7 +191,7 @@
 
 /* E. Founder */
 .pz-founder { --band: var(--pz-yellow); padding: clamp(44px, 6vw, 88px) 0; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
-.pz-portrait { position: relative; justify-self: center; width: min(100%, 300px); transform: rotate(-3deg); }
+.pz-portrait { position: relative; justify-self: center; width: min(100%, 240px); transform: rotate(-2deg); }
 .pz-portrait img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 20%; border: 3px solid var(--pz-ink); border-radius: 0 64px 0 0; background: var(--pz-pink); mix-blend-mode: multiply; filter: grayscale(1) contrast(1.1); }
 .pz-portrait::before { content: ''; position: absolute; inset: 14px -14px -14px 14px; background: var(--pz-cobalt); z-index: -1; border-radius: 0 64px 0 0; border: 3px solid var(--pz-ink); }
 .pz-portrait figcaption { margin-top: 18px; font-family: var(--mono); font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; background: var(--pz-ink); color: #fff7e8; display: inline-block; padding: 8px 12px; }

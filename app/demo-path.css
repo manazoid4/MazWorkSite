@@ -35,7 +35,7 @@
 
 /* LinkedIn landing hello */
 .li-hello { display: grid; gap: 20px; grid-template-columns: auto minmax(0, 1fr); align-items: start; }
-.li-photo { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; filter: grayscale(1); border: 2px solid var(--ink); }
+.li-photo { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; filter: grayscale(1); border: 1px solid var(--ink); }
 @media (max-width: 560px) { .li-hello { grid-template-columns: 1fr; } .li-photo { width: 72px; height: 72px; } }
 
 /* Demo page FAQ */

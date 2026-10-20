@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function SolutionsPage() {
   return (
-    <main className="s-home">
+    <main className="s-home mw-light sol-refresh">
       <SiteHeader /><ServiceSchema path="/solutions" />
       <section className="s-hero s-hero-short" id="main-content" tabIndex={-1} aria-labelledby="solutions-title">
         <Breadcrumbs items={[{ label: 'Solutions' }]} />
