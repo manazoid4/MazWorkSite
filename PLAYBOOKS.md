@@ -28,6 +28,7 @@ Task: <what you want>
 | 7 | [LinkedIn engine](docs/playbooks/7-linkedin-engine.md) | owner leads, connection notes, 3 posts a week | any with web browsing |
 | 8 | [Coding tasks for agents](docs/playbooks/8-coding-tasks-for-agents.md) | a ready brief for Codex or OpenCode | any |
 | 9 | [Weekly review](docs/playbooks/9-weekly-review.md) | what worked, what to cut, next week's plan | any |
+| 11 | [Tuesday Brief](docs/playbooks/11-tuesday-brief.md) | weekly news post + 8-page carousel PDF | any with web browsing |
 
 ## Suggested week (about 1 hour a day for Maz)
 - Mon: playbook 9 (review) → pick the week's 3 goals.

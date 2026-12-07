@@ -1,0 +1,141 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Tuesday Brief 01</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0e3a2c;--gold:#d9b864;--cream:#f6efdf;--ink:#0e3a2c;--line:rgba(246,239,223,.28)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#222;font-family:Manrope,sans-serif}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--green);color:var(--cream);padding:150px 90px 140px;display:flex;flex-direction:column;page-break-after:always;break-after:page}
+.slide.cream{background:var(--cream);color:var(--ink);--line:rgba(14,58,44,.3)}
+.top,.bot{position:absolute;left:90px;right:90px;display:flex;justify-content:space-between;font-weight:800;font-size:26px;letter-spacing:.14em;text-transform:uppercase}
+.top{top:64px;color:var(--gold)}
+.cream .top{color:var(--green)}
+.bot{bottom:60px;font-weight:700;font-size:24px;letter-spacing:.02em;text-transform:none}
+.top i,.bot i{font-style:normal}
+h1,h2{font-family:"Big Shoulders Display",sans-serif;font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+h1{font-size:200px}
+h2{font-size:150px}
+.gold{color:var(--gold)}
+.cream h2{line-height:1.1}
+.cream .gold{color:var(--green);background:var(--gold);padding:0 14px;margin-left:-14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.kicker{font-weight:800;font-size:30px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:26px}
+.cream .kicker{color:var(--green)}
+p.lead{font-size:46px;line-height:1.28;font-weight:500;max-width:880px}
+p.lead b{font-weight:800}
+.grow{flex:1}
+.card{border:4px solid var(--cream);padding:40px 44px}
+.cream .card{border-color:var(--green)}
+.card.fill{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.cream .card.fill{background:var(--green);color:var(--cream);border-color:var(--green)}
+.card .tag{font-weight:800;font-size:24px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+.card .big{font-family:"Big Shoulders Display";font-weight:800;text-transform:uppercase;font-size:84px;line-height:.95}
+.card p{font-size:38px;line-height:1.3;font-weight:500}
+.stack{display:flex;flex-direction:column;gap:28px}
+.num{font-family:"Big Shoulders Display";font-weight:800;font-size:300px;line-height:.85;color:var(--gold)}
+.row{display:flex;align-items:center;gap:34px;padding:22px 0;border-top:4px solid var(--line)}
+.row:last-child{border-bottom:4px solid var(--line)}
+.row .n{font-family:"Big Shoulders Display";font-weight:800;font-size:150px;line-height:.85;color:var(--gold);min-width:470px}
+.row .t{font-size:38px;line-height:1.25;font-weight:700}
+.step{display:flex;gap:32px;align-items:flex-start;padding:34px 0;border-top:4px solid var(--line)}
+.step:last-child{border-bottom:4px solid var(--line)}
+.step .k{font-family:"Big Shoulders Display";font-weight:800;font-size:120px;line-height:.8;color:var(--gold);min-width:90px}
+.step .t{font-size:42px;line-height:1.25;font-weight:700}
+.step .t span{display:block;font-weight:500;font-size:34px;margin-top:8px}
+.msg{background:var(--cream);color:var(--ink);padding:56px 56px 60px;font-size:54px;line-height:1.25;font-weight:700;border:4px solid var(--cream)}
+.src{font-size:25px;line-height:1.4;font-weight:500}
+</style>
+
+<!-- 1 COVER -->
+<section class="slide">
+  <div class="top"><span>Tuesday Brief &nbsp;No. 01</span><span>01 / 08</span></div>
+  <div class="grow"></div>
+  <div class="kicker">This week in tech, in plain English</div>
+  <h1>17.6 million AI files were left <span class="gold">open.</span></h1>
+  <p class="lead" style="margin-top:44px">Nobody broke in. The door was open. Here is what to do about it.</p>
+  <div class="bot"><span>Maz Works</span><span>mazworks.uk</span></div>
+</section>
+
+<!-- 2 HEADLINE VS FACT -->
+<section class="slide cream">
+  <div class="top"><span>Tuesday Brief &nbsp;No. 01</span><span>02 / 08</span></div>
+  <div class="kicker">The headline vs the facts</div>
+  <h2 style="font-size:130px;margin-bottom:56px">Scary version. <span class="gold">True version.</span></h2>
+  <div class="stack">
+    <div class="card"><div class="tag">How one headline put it</div><p>"Security breach at AI aggregator exposes over 18 million files."</p></div>
+    <div class="card fill"><div class="tag">What the researchers found</div><p>An online storage folder was set to public. <b>No sign anyone downloaded anything.</b> It has been closed.</p></div>
+  </div>
+  <div class="bot"><span>Maz Works</span><span>mazworks.uk</span></div>
+</section>
+
+<!-- 3 NUMBERS -->
+<section class="slide">
+  <div class="top"><span>Tuesday Brief &nbsp;No. 01</span><span>03 / 08</span></div>
+  <div class="kicker">What was sitting there</div>
+  <div style="margin-top:20px">
+    <div class="row"><div class="n">17.6M</div><div class="t">files in one public storage folder</div></div>
+    <div class="row"><div class="n">144K+</div><div class="t">saved chats between users and AI models</div></div>
+    <div class="row"><div class="n">22.7 TB</div><div class="t">of images, video, audio and documents</div></div>
+  </div>
+  <p class="lead" style="margin-top:40px;font-size:36px">Some chats held personal details, like addresses and dates of birth. Found in August, closed by September, made public on 21 October.</p>
+  <div class="bot"><span>Maz Works</span><span>mazworks.uk</span></div>
+</section>
+
+<!-- 4 JARGON -->
+<section class="slide cream">
+  <div class="top"><span>Tuesday Brief &nbsp;No. 01</span><span>04 / 08</span></div>
+  <div class="kicker">Jargon, translated</div>
+  <h2 style="margin-bottom:56px">Two terms, <span class="gold">one line each</span></h2>
+  <div class="stack">
+    <div class="card fill"><div class="tag">"AI aggregator"</div><p>One website where you can use ChatGPT, Claude, Gemini and others. A middleman for AI tools. This one is called 302.ai.</p></div>
+    <div class="card"><div class="tag">"Storage bucket"</div><p>An online filing cabinet. Someone chooses who can open it. This one was left open to everyone.</p></div>
+  </div>
+  <div class="bot"><span>Maz Works</span><span>mazworks.uk</span></div>
+</section>
+
+<!-- 5 WHY YOU CARE -->
+<section class="slide">
+  <div class="top"><span>Tuesday Brief &nbsp;No. 01</span><span>05 / 08</span></div>
+  <div class="kicker">Why a business owner or manager should care</div>
+  <h2 style="margin-bottom:56px">Your team's chats <span class="gold">live somewhere.</span></h2>
+  <p class="lead" style="margin-bottom:30px">When someone pastes text into an AI tool, it goes to another company's computers.</p>
+  <p class="lead" style="margin-bottom:30px">Keeping it locked is that company's job. Most of us never check.</p>
+  <p class="lead"><b>Do you know which AI tools your team uses?</b></p>
+  <div class="bot"><span>Maz Works</span><span>mazworks.uk</span></div>
+</section>
+
+<!-- 6 DON'T PANIC -->
+<section class="slide cream">
+  <div class="top"><span>Tuesday Brief &nbsp;No. 01</span><span>06 / 08</span></div>
+  <div class="kicker">The calm bit</div>
+  <h2 style="margin-bottom:46px">Don't panic. <span class="gold">Do three things.</span></h2>
+  <div>
+    <div class="step"><div class="k">1</div><div class="t">Make a list<span>Which AI tools does your team use for work?</span></div></div>
+    <div class="step"><div class="k">2</div><div class="t">Set one rule<span>No customer details, contracts or passwords go in.</span></div></div>
+    <div class="step"><div class="k">3</div><div class="t">Pick the tools you allow<span>Fewer tools, chosen on purpose, with work accounts.</span></div></div>
+  </div>
+  <div class="bot"><span>Maz Works</span><span>mazworks.uk</span></div>
+</section>
+
+<!-- 7 MESSAGE -->
+<section class="slide">
+  <div class="top"><span>Tuesday Brief &nbsp;No. 01</span><span>07 / 08</span></div>
+  <div class="kicker">Copy this. Send it today.</div>
+  <h2 style="margin-bottom:50px">One message to <span class="gold">your team</span></h2>
+  <div class="msg">"Which AI tools do you use for work, and what kind of things do you paste into them?"</div>
+  <p class="lead" style="margin-top:50px;font-size:40px">Send it in your team chat. It takes one minute.</p>
+  <div class="bot"><span>Maz Works</span><span>mazworks.uk</span></div>
+</section>
+
+<!-- 8 GOOD VS RED FLAG -->
+<section class="slide cream">
+  <div class="top"><span>Tuesday Brief &nbsp;No. 01</span><span>08 / 08</span></div>
+  <div class="kicker">How to read the replies</div>
+  <h2 style="margin-bottom:46px">Good answer. <span class="gold">Red flag.</span></h2>
+  <div class="stack">
+    <div class="card fill"><div class="tag">Good answer</div><p>A short list of tools, and a clear rule about what never goes in.</p></div>
+    <div class="card"><div class="tag">Red flag</div><p>"Not sure." Or "everyone just uses their own account."</p></div>
+  </div>
+  <p class="src" style="margin-top:44px">Source: Cybernews research on 302.ai, published 21 October 2026. Figures are as reported by Cybernews.</p>
+  <div class="bot"><span>Tuesday Brief, every week</span><span>mazworks.uk</span></div>
+</section>

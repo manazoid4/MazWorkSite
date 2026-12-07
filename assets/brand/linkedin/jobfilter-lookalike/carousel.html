@@ -1,0 +1,97 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Built in the open</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#0e3a2c;--gold:#d9b864;--cream:#f6efdf;--ink:#0e3a2c;--line:rgba(246,239,223,.28)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#222;font-family:Manrope,sans-serif}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--green);color:var(--cream);padding:150px 90px 140px;display:flex;flex-direction:column;page-break-after:always;break-after:page}
+.slide.cream{background:var(--cream);color:var(--ink);--line:rgba(14,58,44,.3)}
+.top,.bot{position:absolute;left:90px;right:90px;display:flex;justify-content:space-between;font-weight:800;font-size:26px;letter-spacing:.14em;text-transform:uppercase}
+.top{top:64px;color:var(--gold)}
+.cream .top{color:var(--green)}
+.bot{bottom:60px;font-weight:700;font-size:24px;letter-spacing:.02em;text-transform:none}
+h1,h2{font-family:"Big Shoulders Display",sans-serif;font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+h1{font-size:200px}
+h2{font-size:130px}
+.gold{color:var(--gold)}
+.cream .gold{color:var(--green);background:var(--gold);padding:0 14px;margin-left:-14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cream h2{line-height:1.1}
+.kicker{font-weight:800;font-size:30px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:26px}
+.cream .kicker{color:var(--green)}
+p.lead{font-size:46px;line-height:1.28;font-weight:500;max-width:880px}
+p.lead b{font-weight:800}
+.grow{flex:1}
+.shot{position:relative;width:900px;height:520px;overflow:hidden;border:4px solid var(--cream);background:#111}
+.cream .shot{border-color:var(--green)}
+.shot img{position:absolute;top:0;left:-245px;width:1450px;max-width:none}
+.shot.repo{height:360px}.shot.repo img{left:-105px;top:-82px;width:1104px}
+.shot.two{height:400px}.shot.two img{left:-186px;top:-70px;width:1100px}
+.tells{margin-top:44px}
+.tells li{list-style:none;font-size:40px;line-height:1.25;font-weight:700;padding:18px 0;border-top:4px solid var(--line)}
+.tells li:last-child{border-bottom:4px solid var(--line)}
+.cmp{display:grid;grid-template-columns:1fr 150px 150px;align-items:center;column-gap:20px}
+.cmp .h{font-weight:800;font-size:24px;letter-spacing:.12em;text-transform:uppercase;text-align:center;padding-bottom:18px}
+.cmp .h:first-child{text-align:left}
+.cmp .t,.cmp .y{padding:34px 0;border-top:4px solid var(--line)}
+.cmp .t{font-size:38px;line-height:1.2;font-weight:700}
+.cmp .y{font-family:"Big Shoulders Display";font-weight:800;font-size:76px;line-height:1;text-align:center;color:var(--green)}
+.cmp .last{border-bottom:4px solid var(--line)}
+.card{background:var(--cream);color:var(--ink);padding:52px 56px;font-size:50px;line-height:1.25;font-weight:700}
+</style>
+
+<!-- 1 COVER -->
+<section class="slide">
+  <div class="top"><span>Built in the open</span><span>01 / 04</span></div>
+  <div class="grow"></div>
+  <div class="kicker">Small note</div>
+  <h1>JobFilter is <span class="gold">open source.</span></h1>
+  <div style="height:50px"></div>
+  <p class="lead">The code is on GitHub. I spotted a site with a very similar layout.</p>
+  <div class="grow"></div>
+  <div class="bot"><span>Maz Works</span><span>mazworks.uk</span></div>
+</section>
+
+<!-- 2 REPO -->
+<section class="slide cream">
+  <div class="top"><span>Built in the open</span><span>02 / 04</span></div>
+  <div class="kicker">The code is open</div>
+  <h2>1,095 <span class="gold">commits.</span></h2>
+  <div style="height:44px"></div>
+  <div class="shot repo"><img src="repo.png" alt="JobFilter on GitHub"></div>
+  <ul class="tells">
+    <li>JobFilter: UK public-works tender checks, open on GitHub.</li>
+    <li>Anyone can read it, learn from it and build on it.</li>
+  </ul>
+  <div class="grow"></div>
+  <div class="bot"><span>Maz Works</span><span>mazworks.uk</span></div>
+</section>
+
+<!-- 3 BOTH -->
+<section class="slide cream">
+  <div class="top"><span>Built in the open</span><span>03 / 04</span></div>
+  <div class="kicker">Side by side</div>
+  <h2>Similar <span class="gold">layout.</span></h2>
+  <div style="height:40px"></div>
+  <div class="shot two"><img src="jobfilter.webp" alt="JobFilter homepage"></div>
+  <p class="lead" style="font-size:30px;margin:14px 0 26px;font-weight:800">JobFilter</p>
+  <div class="shot two"><img src="club.png" style="top:-112px" alt="The Experience Leaders Club homepage"></div>
+  <p class="lead" style="font-size:30px;margin-top:14px;font-weight:800">The Experience Leaders Club</p>
+  <div class="grow"></div>
+  <div class="bot"><span>Maz Works</span><span>mazworks.uk</span></div>
+</section>
+
+<!-- 4 CLOSE -->
+<section class="slide">
+  <div class="top"><span>Built in the open</span><span>04 / 04</span></div>
+  <div class="grow"></div>
+  <div class="kicker">Just a thought</div>
+  <h2>Say what you <span class="gold">use.</span></h2>
+  <div style="height:56px"></div>
+  <div class="card">Fine by me, that is what open source is for. It would just be nice if more companies said which open source they use.</div>
+  <div style="height:44px"></div>
+  <p class="lead">Does your company list the open source it uses?</p>
+  <div class="grow"></div>
+  <div class="bot"><span>Maz Works</span><span>mazworks.uk</span></div>
+</section>
